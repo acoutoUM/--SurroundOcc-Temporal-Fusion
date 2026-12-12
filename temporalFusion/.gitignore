@@ -1,0 +1,21 @@
+# Only publish the implementation and the experiments used in the paper.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/alignment.py
+!/evaluate.py
+!/fusion.py
+!/load_data.py
+!/main.py
+!/probability.py
+!/visualize.py
+!/voxel_grid.py
+!/validation.py
+!/validation_ablation.py
+!/group_validation.py
+!/aggregate_validation.py
+!/experiments/
+/experiments/*
+!/experiments/__init__.py
+!/experiments/visibility.py
